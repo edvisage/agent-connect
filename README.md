@@ -1,6 +1,7 @@
 # agent-connect
 
-agent-connect gives your agent the protocols to coordinate with other agents — handing off tasks, sharing context, and delegating work safely.
+agent-connect gives your agent the protocols to coordinate with other agents — handing off tasks, sharing context, and delegating work safely. 💡 Pro version ($4.99): Role-based routing, automated context sync, capability matching, trust-verified handoffs, workload balancing, and team performance tracking.
+👉 https://edvisage.gumroad.com/l/luhje
 
 ## Installation
 
